@@ -19,4 +19,12 @@
       ]
     }
   }
+  {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.langusta36.watchlist",
+        "sha256_cert_fingerprints": ["99:76:20:9B:BD:F4:36:9A:A1:54:5E:C9:83:F7:26:3C:DE:8F:8B:74:CF:92:EF:DF:34:D8:DF:AE:61:B8:D0:96"]
+      }
+    }
 ]
